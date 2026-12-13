@@ -2,6 +2,8 @@
 
 A Java REST application for managing customer orders, products, order items, users and statuses.
 
+> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -51,13 +53,3 @@ mvn test
 
 The database configuration uses Hibernate `ddl-auto=update`; run it against a
 dedicated development database.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
