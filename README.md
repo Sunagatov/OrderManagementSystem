@@ -1,14 +1,30 @@
-# Order Management System
+<div align="center">
+  <h1>Order Management System</h1>
+  <p><strong>📦 Manage orders, line items and fulfilment status through a Spring Boot REST API.</strong></p>
+  <p>
+    <a href="#api-areas">📖 Endpoints</a> ·
+    <a href="#local-setup">🚀 Local setup</a> ·
+    <a href="#structure-and-checks">🧪 Tests</a> ·
+    <a href="https://github.com/Sunagatov/OrderManagementSystem/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="pom.xml"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-357A38?style=flat-square"></a>
+    <a href="pom.xml"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java REST application for managing customer orders, products, order items, users and statuses.
+> 🕰️ **2019 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🔎 Trace an order update
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+Start with the [order controller](src/main/java/com/zufar/order/OrderController.java) to see the HTTP routes. Follow the DTO into [the order service](src/main/java/com/zufar/order/OrderService.java), then compare the result with [the service tests](src/test/java/com/zufar/service/OrderServiceTest.java).
+
+To examine status changes separately, start with `/statuses` and the [status service](src/main/java/com/zufar/status/StatusService.java). Check [the access rules](src/main/java/com/zufar/configuration/SecurityConfig.java) before trying these routes locally.
 
 ## API areas
 
