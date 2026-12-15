@@ -12,6 +12,9 @@
     <a href="pom.xml"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-245CA6?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/OrderManagementSystem/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/OrderManagementSystem?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
@@ -19,6 +22,14 @@
 </div>
 
 > 🕰️ **2019 project.** The instructions use the original toolchain. Use an isolated local environment.
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Download the WAR](https://github.com/Sunagatov/OrderManagementSystem/releases/download/v2026.12.15/OrderManagementSystem-2026.12.15.war) · [Release notes](https://github.com/Sunagatov/OrderManagementSystem/releases/latest) · [SHA256SUMS](https://github.com/Sunagatov/OrderManagementSystem/releases/download/v2026.12.15/SHA256SUMS)
+
+Run the executable WAR with Java 8 and a dedicated PostgreSQL database. Set `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME` and `SPRING_DATASOURCE_PASSWORD`. All 18 service tests passed against a temporary database. This build uses Spring Boot’s existing logging bridge.
 
 ## 🔎 Trace an order update
 
