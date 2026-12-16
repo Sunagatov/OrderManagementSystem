@@ -3,3 +3,8 @@ nb-configuration.xml
 *.iml
 /.idea/
 *.NavData
+
+# Local credentials
+.env
+.env.*
+!.env.example
