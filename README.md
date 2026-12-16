@@ -58,7 +58,7 @@ Java · Spring Boot 2.1 · Spring Security · Spring Data JPA · PostgreSQL · M
 
 1. Use JDK 8 and Maven with the legacy Spring Boot dependency set.
 2. Create a local PostgreSQL database named `order`.
-3. Supply local connection settings through `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME` and `SPRING_DATASOURCE_PASSWORD`, or adapt the development configuration.
+3. Supply local connection settings through `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME` and `SPRING_DATASOURCE_PASSWORD` in your shell or IDE. The username and password are required and have no checked-in defaults. [.env.example](.env.example) lists the variable names; a private `.env` copy is ignored by Git, but must be exported explicitly because Spring does not load it automatically. Use a dedicated account with a fresh unique password.
 4. Build and start:
 
    ```bash
@@ -80,3 +80,9 @@ mvn test
 
 The database configuration uses Hibernate `ddl-auto=update`; run it against a
 dedicated development database.
+
+Changing environment variables does not change an existing database account's
+password. If you used the former checked-in credentials, rotate the actual
+database password (for example with the interactive `psql` `\password` command)
+and update your private environment. The historical values remain in Git history
+and must be treated as exposed, including anywhere they were reused.

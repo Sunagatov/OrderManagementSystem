@@ -1,8 +1,8 @@
 spring:
   datasource:
     url: 'jdbc:postgresql://localhost:5432/order'
-    username: 'zufar'
-    password: 'zufar'
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
     driver-class-name: org.postgresql.Driver
     hikari:
       connectionTimeout: 20000
