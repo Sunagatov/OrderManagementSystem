@@ -34,16 +34,13 @@
         <!--                                           Spring framework properties                                   -->
         <spring.framework.boot-starter.version>2.1.5.RELEASE</spring.framework.boot-starter.version>
         <!--                                              Database properties                                        -->
-        <postgressql.version>42.2.5</postgressql.version>
+        <postgressql.version>42.7.15</postgressql.version>
         <flywaydb.core.version>6.0.1</flywaydb.core.version>
         <!--                                              Testing properties                                         -->
-        <junit.version>4.12</junit.version>
+        <junit.version>4.13.2</junit.version>
         <org.hamcrest.version>1.3</org.hamcrest.version>
         <spring-boot-starter-test.version>2.1.5.RELEASE</spring-boot-starter-test.version>
         <spring-boot-starter-security-test.version>5.2.0.RELEASE</spring-boot-starter-security-test.version>
-        <!--                                              Logging properties                                         -->
-        <log4j.api.version>2.8.2</log4j.api.version>
-        <log4j.core.version>2.8.2</log4j.core.version>
         <!--                                              Util properties                                            -->
         <org.projectlombok.version>1.18.8</org.projectlombok.version>
     </properties>
@@ -101,17 +98,6 @@
             <artifactId>hamcrest-all</artifactId>
             <version>${org.hamcrest.version}</version>
             <scope>test</scope>
-        </dependency>
-        <!--                                               Logging dependencies                                      -->
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-api</artifactId>
-            <version>${log4j.api.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-core</artifactId>
-            <version>${log4j.core.version}</version>
         </dependency>
         <!--                                               Util dependencies                                      -->
         <dependency>
